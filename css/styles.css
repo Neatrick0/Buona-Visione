@@ -1,0 +1,122 @@
+/* ============================================================
+   BUONA VISIONE — Estilos Principales
+   Archivo: css/styles.css
+   ============================================================ */
+
+/* ---- Fuentes (importadas desde Google Fonts) ---- */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Montserrat:wght@400;600;700;800&display=swap');
+
+/* ---- Variables globales de color ---- */
+:root {
+    --color-yellow: #FFD100;
+    --color-dark:   #111827;
+    --color-gray:   #F3F4F6;
+    --color-text:   #374151;
+}
+
+/* ---- Base ---- */
+body {
+    background-color: #e5e7eb;
+    -webkit-font-smoothing: antialiased;
+    color: var(--color-text);
+    font-family: 'Inter', sans-serif;
+}
+
+/* ============================================================
+   PÁGINAS A4
+   ============================================================ */
+.page {
+    width: 210mm;
+    height: 297mm;
+    background: white;
+    margin: 2rem auto;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    page-break-after: always;
+}
+
+/* ============================================================
+   ELEMENTOS EDITORIALES
+   ============================================================ */
+.yellow-accent {
+    width: 60px;
+    height: 4px;
+    background-color: var(--color-yellow);
+    margin-bottom: 1.5rem;
+}
+
+/* ============================================================
+   LISTA DE PRECIOS
+   ============================================================ */
+.price-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    padding: 1rem 0;
+    border-bottom: 1px solid #e5e7eb;
+    transition: all 0.3s ease;
+}
+
+.price-row:hover {
+    background-color: #fefce8;
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+}
+
+.price-leader {
+    flex-grow: 1;
+    border-bottom: 1px dotted #d1d5db;
+    margin: 0 15px;
+    position: relative;
+    top: -4px;
+}
+
+/* ============================================================
+   CHATBOT — Indicador de escritura
+   ============================================================ */
+.typing-indicator span {
+    display: inline-block;
+    width: 6px;
+    height: 6px;
+    background-color: #9CA3AF;
+    border-radius: 50%;
+    margin: 0 2px;
+    animation: bounce 1.4s infinite ease-in-out both;
+}
+
+.typing-indicator span:nth-child(1) { animation-delay: -0.32s; }
+.typing-indicator span:nth-child(2) { animation-delay: -0.16s; }
+
+@keyframes bounce {
+    0%, 80%, 100% { transform: scale(0); }
+    40%           { transform: scale(1); }
+}
+
+/* ============================================================
+   IMPRESIÓN
+   ============================================================ */
+@media print {
+    body {
+        background: white;
+        margin: 0;
+    }
+
+    .page {
+        margin: 0;
+        box-shadow: none;
+        page-break-after: always;
+    }
+
+    /* Ocultar widget de chat al imprimir */
+    #chat-widget {
+        display: none !important;
+    }
+
+    * {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+    }
+}

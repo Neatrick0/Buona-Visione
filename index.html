@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio Comercial - BUONA VISIONE</title>
+
+    <!-- Tailwind CSS (CDN) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+
+    <!-- Configuración de Tailwind (colores y fuentes personalizadas) -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        bv: {
+                            yellow: '#FFD100',
+                            dark:   '#111827',
+                            gray:   '#F3F4F6',
+                            text:   '#374151'
+                        }
+                    },
+                    fontFamily: {
+                        sans:    ['Inter', 'sans-serif'],
+                        heading: ['Montserrat', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Estilos propios -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="font-sans">
+
+    <!-- ============================================================
+         PÁGINA 1: PORTADA
+         ============================================================ -->
+    <div class="page">
+        <!-- Encabezado / Logo -->
+        <div class="px-16 pt-16 pb-8 flex justify-between items-center z-10">
+            <div class="flex items-center gap-4">
+                <div class="w-24 h-24 flex items-center justify-center">
+                    <!-- Logo: coloca el archivo en images/ y ajusta el nombre si es necesario -->
+                    <img src="images/Logo.png" alt="Logo Buona Visione" class="w-full h-full object-contain">
+                </div>
+                <div>
+                    <h1 class="font-heading font-bold text-2xl tracking-tight text-bv-dark">BUONA VISIONE</h1>
+                    <p class="text-xs tracking-[0.2em] text-gray-500 uppercase">Óptica & Estilo</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Título principal -->
+        <div class="px-16 pt-8 pb-12 z-10">
+            <div class="yellow-accent mb-6"></div>
+            <h2 class="font-heading font-extrabold text-6xl leading-[1.1] text-bv-dark mb-4">
+                Salud visual<br>
+                <span class="text-gray-400 font-light">& estilo a</span><br>
+                tu medida.
+            </h2>
+            <p class="text-lg text-gray-500 max-w-md font-light">
+                Descubre un portafolio diseñado para cuidar tus ojos con la tecnología más avanzada, gran variedad en monturas y atención especializada.
+            </p>
+        </div>
+
+        <!-- Imagen hero -->
+        <div class="flex-grow relative mt-4">
+            <div class="absolute inset-0 bg-bv-yellow w-2/3 h-full rounded-tr-[100px] z-0 opacity-20"></div>
+            <img src="https://images.unsplash.com/photo-1591076482161-42ce6da69f67?auto=format&fit=crop&q=80&w=1200"
+                 alt="Modelo elegante con gafas"
+                 class="absolute bottom-0 right-0 w-11/12 h-[90%] object-cover object-top rounded-tl-[80px] shadow-2xl z-10">
+        </div>
+    </div>
+
+    <!-- ============================================================
+         PÁGINA 2: QUIÉNES SOMOS
+         ============================================================ -->
+    <div class="page">
+        <div class="px-16 py-20 flex flex-col h-full">
+            <div class="grid grid-cols-12 gap-12 h-full items-center">
+
+                <!-- Columna de texto -->
+                <div class="col-span-6 flex flex-col justify-center">
+                    <p class="text-bv-yellow font-bold tracking-widest text-sm uppercase mb-4">Nuestra Esencia</p>
+                    <h2 class="font-heading font-bold text-4xl text-bv-dark mb-8">Quiénes<br>Somos</h2>
+                    <div class="yellow-accent w-12"></div>
+
+                    <p class="text-gray-600 leading-relaxed mb-6 font-light text-lg">
+                        En <strong class="font-semibold text-bv-dark">BUONA VISIONE</strong>, creemos que una visión perfecta no debe estar reñida con el estilo. Somos profesionales apasionados por la salud visual.
+                    </p>
+                    <p class="text-gray-600 leading-relaxed mb-10 font-light text-lg">
+                        Nuestro enfoque combina experiencia clínica, servicio altamente personalizado y una gran variedad de productos de calidad mundial para todas las necesidades.
+                    </p>
+
+                    <!-- Íconos destacados -->
+                    <div class="grid grid-cols-3 gap-4 mt-4">
+                        <div class="flex flex-col gap-2">
+                            <i class="fas fa-user-md text-2xl text-bv-yellow"></i>
+                            <span class="text-xs font-semibold text-bv-dark uppercase tracking-wider">Experiencia</span>
+                        </div>
+                        <div class="flex flex-col gap-2">
+                            <i class="fas fa-gem text-2xl text-bv-yellow"></i>
+                            <span class="text-xs font-semibold text-bv-dark uppercase tracking-wider">Calidad</span>
+                        </div>
+                        <div class="flex flex-col gap-2">
+                            <i class="fas fa-handshake text-2xl text-bv-yellow"></i>
+                            <span class="text-xs font-semibold text-bv-dark uppercase tracking-wider">Servicio</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Columna de imagen -->
+                <div class="col-span-6 h-full py-12 relative">
+                    <div class="absolute inset-y-0 right-0 w-full bg-bv-gray rounded-l-3xl -z-10 mt-20 mb-20"></div>
+                    <img src="https://images.unsplash.com/photo-1582142407894-ec85a1260a46?auto=format&fit=crop&q=80&w=800"
+                         alt="Óptica moderna"
+                         class="w-full h-full object-cover shadow-lg rounded-xl">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================================
+         PÁGINA 3: SERVICIOS
+         ============================================================ -->
+    <div class="page bg-bv-gray">
+        <div class="px-16 py-20 flex flex-col h-full">
+            <div class="text-center mb-16 mt-8">
+                <div class="yellow-accent w-16 mx-auto mb-6"></div>
+                <h2 class="font-heading font-bold text-4xl text-bv-dark mb-4">Nuestros Servicios</h2>
+                <p class="text-gray-500 font-light max-w-lg mx-auto">Soluciones integrales diseñadas para garantizar tu bienestar visual y comodidad en cada etapa.</p>
+            </div>
+
+            <!-- Grid de servicios -->
+            <div class="grid grid-cols-2 gap-8 flex-grow content-start">
+
+                <div class="bg-white p-8 rounded-xl shadow-sm border border-gray-100 flex gap-6 items-start">
+                    <div class="w-14 h-14 rounded-full bg-yellow-50 flex items-center justify-center flex-shrink-0 text-bv-yellow text-xl">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-heading font-bold text-lg text-bv-dark mb-2">Consulta de Optometría</h3>
+                        <p class="text-gray-500 text-sm leading-relaxed">Evaluación computarizada y profesional para determinar tu diagnóstico con precisión absoluta.</p>
+                    </div>
+                </div>
+
+                <div class="bg-white p-8 rounded-xl shadow-sm border border-gray-100 flex gap-6 items-start">
+                    <div class="w-14 h-14 rounded-full bg-yellow-50 flex items-center justify-center flex-shrink-0 text-bv-yellow text-xl">
+                        <i class="fas fa-glasses"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-heading font-bold text-lg text-bv-dark mb-2">Variedad en Monturas</h3>
+                        <p class="text-gray-500 text-sm leading-relaxed">Asesoría personalizada para elegir la montura perfecta entre nuestra gran variedad de estilos.</p>
+                    </div>
+                </div>
+
+                <div class="bg-white p-8 rounded-xl shadow-sm border border-gray-100 flex gap-6 items-start">
+                    <div class="w-14 h-14 rounded-full bg-yellow-50 flex items-center justify-center flex-shrink-0 text-bv-yellow text-xl">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-heading font-bold text-lg text-bv-dark mb-2">Adaptación de Lentes</h3>
+                        <p class="text-gray-500 text-sm leading-relaxed">Ajustes técnicos precisos para asegurar que tus gafas se sientan cómodas y funcionen perfectamente.</p>
+                    </div>
+                </div>
+
+                <div class="bg-white p-8 rounded-xl shadow-sm border border-gray-100 flex gap-6 items-start">
+                    <div class="w-14 h-14 rounded-full bg-yellow-50 flex items-center justify-center flex-shrink-0 text-bv-yellow text-xl">
+                        <i class="fas fa-clipboard-check"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-heading font-bold text-lg text-bv-dark mb-2">Seguimiento Clínico</h3>
+                        <p class="text-gray-500 text-sm leading-relaxed">Acompañamiento post-venta para asegurar tu adaptación total a tus nuevas gafas o lentes.</p>
+                    </div>
+                </div>
+
+                <div class="bg-white p-8 rounded-xl shadow-sm border border-gray-100 flex gap-6 items-start col-span-2 w-2/3 mx-auto">
+                    <div class="w-14 h-14 rounded-full bg-yellow-50 flex items-center justify-center flex-shrink-0 text-bv-yellow text-xl">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-heading font-bold text-lg text-bv-dark mb-2">Brigadas Empresariales</h3>
+                        <p class="text-gray-500 text-sm leading-relaxed">Llevamos nuestros servicios de salud visual directamente a las empresas, promoviendo el bienestar ocupacional.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================================
+         PÁGINA 4: INTRO PORTAFOLIO
+         ============================================================ -->
+    <div class="page relative bg-bv-dark">
+        <img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&q=80&w=1200"
+             alt="Colección de monturas"
+             class="absolute inset-0 w-full h-full object-cover opacity-40 mix-blend-overlay">
+
+        <div class="absolute inset-0 bg-gradient-to-t from-bv-dark via-transparent to-transparent opacity-90"></div>
+
+        <div class="relative z-10 px-16 py-24 flex flex-col justify-end h-full">
+            <p class="text-bv-yellow font-bold tracking-[0.3em] text-sm uppercase mb-4">Catálogo Premium</p>
+            <h2 class="font-heading font-extrabold text-7xl text-white mb-6 leading-tight">
+                Nuestro<br>Portafolio
+            </h2>
+            <div class="w-24 h-2 bg-bv-yellow mb-8"></div>
+            <p class="text-gray-300 text-xl font-light max-w-lg">
+                Explora nuestra inmensa variedad de monturas de diseño y tecnología en lentes oftálmicos de clase mundial.
+            </p>
+        </div>
+    </div>
+
+    <!-- ============================================================
+         PÁGINA 5: MONTURAS
+         ============================================================ -->
+    <div class="page">
+        <div class="px-16 pt-20 pb-12 flex flex-col h-full">
+            <!-- Encabezado -->
+            <div class="mb-8">
+                <div class="flex items-center gap-4 mb-4">
+                    <i class="fas fa-glasses text-3xl text-bv-yellow"></i>
+                    <h2 class="font-heading font-bold text-4xl text-bv-dark">Variedad en Monturas</h2>
+                </div>
+                <p class="text-gray-500 font-light text-lg">Estilos y materiales adaptados a cada personalidad.</p>
+                <div class="mt-4 inline-block bg-bv-dark text-bv-yellow px-6 py-2 rounded-full text-base font-bold tracking-wide shadow-md">
+                    Desde $70.000 COP
+                </div>
+            </div>
+
+            <!-- Grid 2×2 de categorías -->
+            <div class="grid grid-cols-2 gap-x-8 gap-y-10 flex-grow">
+
+                <!-- Acetato -->
+                <div class="flex flex-col group">
+                    <div class="h-48 bg-gray-100 mb-4 overflow-hidden rounded-lg shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1577803645773-f96470509666?auto=format&fit=crop&q=80&w=600"
+                             alt="Monturas Acetato"
+                             class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    </div>
+                    <h3 class="font-heading font-bold text-lg text-bv-dark mb-1">Acetato</h3>
+                    <p class="text-gray-500 text-sm">Resistentes, hipoalergénicas y con variedad de colores vibrantes.</p>
+                </div>
+
+                <!-- Metálicas — imagen local -->
+                <div class="flex flex-col group">
+                    <div class="h-48 bg-gray-100 mb-4 overflow-hidden rounded-lg shadow-sm">
+                        <!-- Coloca image_b316be.jpg en la carpeta images/ -->
+                        <img src="https://www.projectshades.com/cdn/shop/files/2b6e519b-6d69-43ea-b3a5-2e644b8cbeac.png?v=1767343818&width=1024"
+                             alt="Monturas Metálicas"
+                             class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    </div>
+                    <h3 class="font-heading font-bold text-lg text-bv-dark mb-1">Metálicas Exclusivas</h3>
+                    <p class="text-gray-500 text-sm">Elegancia minimalista, diseño delicado y plaquetas ajustables.</p>
+                </div>
+
+                <!-- Sobrepuestas — imagen local -->
+                <div class="flex flex-col group">
+                    <div class="h-48 bg-gray-100 mb-4 overflow-hidden rounded-lg shadow-sm">
+                        <!-- Coloca image_b3163c.jpg en la carpeta images/ -->
+                        <img src="https://voyamifarmacia.com/modules/ph_simpleblog/covers/44.jpg"
+                             alt="Monturas Sobrepuestas"
+                             class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    </div>
+                    <h3 class="font-heading font-bold text-lg text-bv-dark mb-1">Sobrepuestas (Clip-on)</h3>
+                    <p class="text-gray-500 text-sm">Versatilidad total: tus gafas formuladas se transforman en gafas de sol al instante.</p>
+                </div>
+
+                <!-- TR90 / Deportivas -->
+                <div class="flex flex-col group">
+                    <div class="h-48 bg-gray-100 mb-4 overflow-hidden rounded-lg shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1701252374715-b5d8ab0b5f2c?q=80&w=764&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                             alt="Monturas TR90"
+                             class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    </div>
+                    <h3 class="font-heading font-bold text-lg text-bv-dark mb-1">Tecnología TR90</h3>
+                    <p class="text-gray-500 text-sm">Material de memoria ultra-flexible y ultraligero. Resistentes a impactos.</p>
+                </div>
+
+            </div>
+
+            <div class="mt-6 border-t border-gray-200 pt-4 text-center text-sm text-gray-400">
+                * Contamos con cientos de referencias físicas en diferentes marcas.
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================================
+         PÁGINA 6: LENTES OFTÁLMICOS
+         ============================================================ -->
+    <div class="page bg-white">
+        <div class="px-16 py-20">
+            <div class="mb-16">
+                <p class="text-bv-yellow font-bold tracking-widest text-sm uppercase mb-2">Tecnología Visual</p>
+                <h2 class="font-heading font-bold text-4xl text-bv-dark mb-6">Lentes Oftálmicos</h2>
+                <div class="yellow-accent"></div>
+                <p class="text-gray-500 font-light">Nuestros lentes básicos y de protección digital ofrecen claridad óptica superior (Precios en COP).</p>
+            </div>
+
+            <!-- Lista de precios -->
+            <div class="bg-white rounded-xl">
+                <div class="flex flex-col space-y-2">
+
+                    <div class="price-row">
+                        <div class="font-semibold text-bv-dark">CR AR Verde</div>
+                        <div class="price-leader"></div>
+                        <div class="font-bold text-bv-dark text-lg"><span class="text-xs text-gray-400 font-normal mr-1">Desde</span>$80.000</div>
+                    </div>
+
+                    <div class="price-row">
+                        <div class="font-semibold text-bv-dark">Policarbonato AR Verde</div>
+                        <div class="price-leader"></div>
+                        <div class="font-bold text-bv-dark text-lg"><span class="text-xs text-gray-400 font-normal mr-1">Desde</span>$100.000</div>
+                    </div>
+
+                    <div class="price-row mt-6">
+                        <div class="font-semibold text-bv-dark">CR39 AR Blue</div>
+                        <div class="price-leader"></div>
+                        <div class="font-bold text-bv-dark text-lg"><span class="text-xs text-gray-400 font-normal mr-1">Desde</span>$120.000</div>
+                    </div>
+
+                    <div class="price-row">
+                        <div class="font-semibold text-bv-dark">Policarbonato AR Blue</div>
+                        <div class="price-leader"></div>
+                        <div class="font-bold text-bv-dark text-lg"><span class="text-xs text-gray-400 font-normal mr-1">Desde</span>$160.000</div>
+                    </div>
+
+                    <div class="price-row mt-6">
+                        <div class="font-semibold text-bv-dark text-yellow-600">Fotosensible AR Blue</div>
+                        <div class="price-leader"></div>
+                        <div class="font-bold text-bv-dark text-lg"><span class="text-xs text-gray-400 font-normal mr-1">Desde</span>$280.000</div>
+                    </div>
+
+                    <div class="price-row">
+                        <div class="font-semibold text-bv-dark text-yellow-600">Dark Blue</div>
+                        <div class="price-leader"></div>
+                        <div class="font-bold text-bv-dark text-lg"><span class="text-xs text-gray-400 font-normal mr-1">Desde</span>$350.000</div>
+                    </div>
+
+                    <div class="price-row">
+                        <div class="font-semibold text-bv-dark text-yellow-600">Transitions® Gen 8</div>
+                        <div class="price-leader"></div>
+                        <div class="font-bold text-bv-dark text-lg"><span class="text-xs text-gray-400 font-normal mr-1">Desde</span>$500.000</div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="mt-16 bg-bv-gray p-8 rounded-2xl flex items-center gap-8 shadow-sm">
+                <i class="fas fa-shield-halved text-5xl text-bv-yellow"></i>
+                <div>
+                    <h4 class="font-heading font-bold text-bv-dark mb-1">Protección Blue Block</h4>
+                    <p class="text-sm text-gray-500">Recomendado para usuarios de pantallas digitales. Bloquea la luz azul nociva previniendo la fatiga visual.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================================
+         PÁGINA 7: LENTES ESPECIALES
+         ============================================================ -->
+    <div class="page bg-white">
+        <div class="px-16 py-20 flex flex-col h-full">
+            <div class="mb-12">
+                <p class="text-bv-yellow font-bold tracking-widest text-sm uppercase mb-2">Alta Gama</p>
+                <h2 class="font-heading font-bold text-4xl text-bv-dark mb-6">Lentes Especiales</h2>
+                <div class="yellow-accent"></div>
+            </div>
+
+            <div class="grid grid-cols-12 gap-12 flex-grow">
+                <!-- Columna izquierda: precios -->
+                <div class="col-span-7 flex flex-col space-y-2">
+                    <h3 class="font-heading font-bold text-xl mb-4 text-gray-800 border-b pb-2">Multifocales</h3>
+
+                    <div class="price-row">
+                        <div class="font-semibold text-bv-dark">Bifocales</div>
+                        <div class="price-leader"></div>
+                        <div class="font-bold text-bv-dark text-lg"><span class="text-xs text-gray-400 font-normal mr-1">Desde</span>$200.000</div>
+                    </div>
+
+                    <div class="price-row">
+                        <div class="font-semibold text-bv-dark">Progresivos (Estándar)</div>
+                        <div class="price-leader"></div>
+                        <div class="font-bold text-bv-dark text-lg"><span class="text-xs text-gray-400 font-normal mr-1">Desde</span>$300.000</div>
+                    </div>
+
+                    <div class="price-row">
+                        <div class="font-semibold text-bv-dark">Progresivo Fotosensible Blue</div>
+                        <div class="price-leader"></div>
+                        <div class="font-bold text-bv-dark text-lg"><span class="text-xs text-gray-400 font-normal mr-1">Desde</span>$450.000</div>
+                    </div>
+
+                    <h3 class="font-heading font-bold text-xl mt-8 mb-4 text-gray-800 border-b pb-2">Tecnología Especial</h3>
+
+                    <div class="flex items-center gap-3 py-3">
+                        <i class="fas fa-check-circle text-bv-yellow"></i>
+                        <span class="font-medium text-bv-dark">Lentes de Tecnología Digital (FreeForm)</span>
+                    </div>
+                    <div class="flex items-center gap-3 py-3">
+                        <i class="fas fa-check-circle text-bv-yellow"></i>
+                        <span class="font-medium text-bv-dark">Lentes ZEISS® (Premium)</span>
+                    </div>
+                    <div class="flex items-center gap-3 py-3">
+                        <i class="fas fa-check-circle text-bv-yellow"></i>
+                        <span class="font-medium text-bv-dark">Lentes Polarizados (Solares formulados)</span>
+                    </div>
+
+                    <h3 class="font-heading font-bold text-xl mt-8 mb-2 text-gray-800 border-b pb-2">Altos Índices (Extraplanos)</h3>
+                    <div class="flex gap-8 py-2">
+                        <div class="bg-gray-50 px-4 py-2 rounded font-semibold text-bv-dark border border-gray-200">Índice 1.60</div>
+                        <div class="bg-gray-50 px-4 py-2 rounded font-semibold text-bv-dark border border-gray-200">Índice 1.74</div>
+                    </div>
+                    <p class="text-xs text-gray-400 mt-2">Para fórmulas altas, garantizando estética y ligereza máxima.</p>
+                </div>
+
+                <!-- Columna derecha: imagen -->
+                <div class="col-span-5 relative h-full">
+                    <img src="https://f.fcdn.app/imgs/734a9e/opticaestelajinchuk.com/opejuy/7b3b/original/blog/1672/300x300/shutterstock-2290886555-v2.png"
+                         alt="Tecnología óptica"
+                         class="w-full h-[80%] object-cover rounded-xl shadow-md">
+                    <div class="absolute -bottom-6 -left-6 bg-bv-yellow text-bv-dark p-6 rounded-xl shadow-lg max-w-[200px]">
+                        <p class="font-bold font-heading text-lg leading-tight">Precisión en cada milímetro.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================================
+         PÁGINA 8: LENTES DE CONTACTO & DIFERENCIALES
+         ============================================================ -->
+    <div class="page">
+        <!-- Mitad superior: Lentes de Contacto -->
+        <div class="h-1/2 flex">
+            <div class="w-1/2 bg-bv-dark text-white p-16 flex flex-col justify-center">
+                <i class="fas fa-eye-dropper text-4xl text-bv-yellow mb-6"></i>
+                <h2 class="font-heading font-bold text-4xl mb-4">Lentes de<br>Contacto</h2>
+                <p class="text-gray-300 font-light mb-6">Libertad total de movimiento con nuestra línea especializada. Ideales para estética o actividades deportivas.</p>
+                <ul class="space-y-3">
+                    <li class="flex items-center gap-3 font-medium"><i class="fas fa-check text-bv-yellow"></i> Cosméticos (Color)</li>
+                    <li class="flex items-center gap-3 font-medium"><i class="fas fa-check text-bv-yellow"></i> Formulados blandos</li>
+                    <li class="flex items-center gap-3 font-medium"><i class="fas fa-check text-bv-yellow"></i> Tóricos para astigmatismo</li>
+                </ul>
+            </div>
+            <div class="w-1/2 relative bg-blue-50">
+                <img src="https://www.solotica.com/media/wysiwyg/Solotica/colored-contact-lenses/solotica-colored-contacts-category-banner.jpg"
+                     alt="Estuche y Lentes de contacto"
+                     class="w-full h-full object-cover">
+            </div>
+        </div>
+
+        <!-- Mitad inferior: ¿Por qué elegirnos? -->
+        <div class="h-1/2 bg-white p-16 flex flex-col justify-center">
+            <div class="text-center mb-10">
+                <h2 class="font-heading font-bold text-3xl text-bv-dark mb-2">¿Por qué elegirnos?</h2>
+                <div class="yellow-accent w-12 mx-auto"></div>
+            </div>
+
+            <div class="grid grid-cols-4 gap-8">
+                <div class="text-center">
+                    <div class="w-16 h-16 mx-auto bg-gray-50 rounded-full flex items-center justify-center mb-4 text-bv-yellow text-2xl shadow-sm">
+                        <i class="fas fa-user-check"></i>
+                    </div>
+                    <h4 class="font-bold text-sm text-bv-dark mb-2">Atención<br>Personalizada</h4>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 mx-auto bg-gray-50 rounded-full flex items-center justify-center mb-4 text-bv-yellow text-2xl shadow-sm">
+                        <i class="fas fa-medal"></i>
+                    </div>
+                    <h4 class="font-bold text-sm text-bv-dark mb-2">Calidad<br>Garantizada</h4>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 mx-auto bg-gray-50 rounded-full flex items-center justify-center mb-4 text-bv-yellow text-2xl shadow-sm">
+                        <i class="fas fa-layer-group"></i>
+                    </div>
+                    <h4 class="font-bold text-sm text-bv-dark mb-2">Gran Variedad<br>de Monturas</h4>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 mx-auto bg-gray-50 rounded-full flex items-center justify-center mb-4 text-bv-yellow text-2xl shadow-sm">
+                        <i class="fas fa-microscope"></i>
+                    </div>
+                    <h4 class="font-bold text-sm text-bv-dark mb-2">Tecnología<br>Óptica</h4>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================================
+         PÁGINA 9: CONTRAPORTADA / CTA
+         ============================================================ -->
+    <div class="page bg-bv-yellow flex flex-col relative overflow-hidden">
+
+        <div class="absolute -top-40 -right-40 w-96 h-96 bg-white rounded-full opacity-10"></div>
+        <div class="absolute -bottom-20 -left-20 w-72 h-72 bg-black rounded-full opacity-5"></div>
+
+        <div class="flex-grow flex flex-col items-center justify-center text-center px-16 relative z-10">
+
+            <div class="w-32 h-32 flex items-center justify-center mb-10 overflow-hidden">
+                <img src="images/Logo.png" alt="Logo Buona Visione" class="w-full h-full object-contain drop-shadow-lg">
+            </div>
+
+            <h2 class="font-heading font-extrabold text-6xl text-bv-dark mb-6 tracking-tight">
+                Es momento de<br>ver el mundo<br>mejor.
+            </h2>
+
+            <a href="https://wa.me/573134862815?text=Hola%20Buona%20Visione%2C%20quiero%20agendar%20una%20consulta%20de%20optometr%C3%ADa%20%F0%9F%91%93"
+            target="_blank"
+            class="bg-bv-dark text-white px-8 py-4 rounded-full font-bold text-xl mb-16 shadow-lg inline-block transform transition hover:scale-105 cursor-pointer no-underline">
+                AGENDA TU CONSULTA DE OPTOMETRÍA
+            </a>
+
+            <div class="w-full max-w-lg bg-white rounded-2xl p-10 shadow-2xl text-left">
+
+                <div class="flex items-start gap-4 mb-6">
+                    <i class="fab fa-whatsapp text-2xl text-green-500 mt-1"></i>
+                    <div>
+                        <p class="text-xs text-gray-400 font-bold uppercase tracking-wider">Línea de Atención</p>
+                        <p class="text-xl font-bold text-bv-dark">313 486 2815</p>
+                    </div>
+                </div>
+
+            <a href="https://www.google.com/maps/@4.6059849,-74.0732354,3a,75y,106.09h,103.79t/data=!3m7!1e1!3m5!1s072yeFaQzM91SAiFKNLZAQ!2e0!6shttps:%2F%2Fstreetviewpixels-pa.googleapis.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-13.788953829970254%26panoid%3D072yeFaQzM91SAiFKNLZAQ%26yaw%3D106.0945216324176!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MDMyOS4wIKXMDSoASAFQAw%3D%3D"
+            target="_blank"
+            class="flex items-start gap-4 mb-6 no-underline group">
+                <i class="fas fa-map-marker-alt text-2xl text-red-500 mt-1"></i>
+                <div>
+                    <p class="text-xs text-gray-400 font-bold uppercase tracking-wider">Visítanos</p>
+                    <p class="text-base font-medium text-bv-dark group-hover:underline">Carrera 9 # 18 - 60</p>
+                    <p class="text-sm text-gray-500">C.C. Galería Real, Local 33</p>
+                </div>
+            </a>
+
+            <a href="mailto:andreita79k@hotmail.com"
+            class="flex items-start gap-4 no-underline group">
+                <i class="fas fa-envelope text-2xl text-blue-500 mt-1"></i>
+                <div>
+                    <p class="text-xs text-gray-400 font-bold uppercase tracking-wider">Correo Electrónico</p>
+                    <p class="text-sm font-medium text-bv-dark group-hover:underline">andreita79k@hotmail.com</p>
+                </div>
+            </a>
+
+        </div>
+
+        <div class="py-6 text-center text-bv-dark font-semibold text-sm opacity-80 z-10">
+            BUONA VISIONE © 2026 - Salud Visual y Estilo
+        </div>
+    </div>
+
+    <!-- ============================================================
+         WIDGET DE CHAT (Asistente Virtual)
+         ============================================================ -->
+    <div id="chat-widget" class="fixed bottom-6 right-6 z-50 font-sans">
+
+        <!-- Botón flotante -->
+        <button id="chat-toggle"
+                class="bg-bv-dark text-white w-14 h-14 rounded-full shadow-2xl flex items-center justify-center text-2xl hover:bg-gray-800 transition-transform transform hover:scale-110">
+            <i class="fas fa-comment-dots"></i>
+        </button>
+
+        <!-- Ventana del chat -->
+        <div id="chat-window"
+             class="hidden absolute bottom-16 right-0 w-80 bg-white rounded-2xl shadow-2xl border border-gray-100 overflow-hidden flex flex-col h-[400px] transform transition-all">
+
+            <!-- Cabecera -->
+            <div class="bg-bv-yellow p-4 flex justify-between items-center">
+                <div class="flex items-center gap-2">
+                    <div class="w-8 h-8 bg-white rounded-full flex items-center justify-center shadow-sm">
+                        <i class="fas fa-robot text-bv-dark text-sm"></i>
+                    </div>
+                    <h3 class="font-bold text-bv-dark text-sm">Asesor Buona Visione</h3>
+                </div>
+                <button id="close-chat" class="text-bv-dark hover:text-gray-700">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+
+            <!-- Mensajes -->
+            <div id="chat-messages" class="flex-grow p-4 overflow-y-auto bg-gray-50 flex flex-col gap-3 text-sm">
+                <div class="bg-white p-3 rounded-xl rounded-tl-none shadow-sm text-gray-600 self-start max-w-[85%] border border-gray-100">
+                    ¡Hola! Soy el asistente virtual de Buona Visione. ¿Tienes alguna duda sobre nuestros precios, monturas o quieres agendar una consulta de optometría?
+                </div>
+            </div>
+
+            <!-- Área de entrada -->
+            <div class="p-3 bg-white border-t border-gray-200 flex gap-2">
+                <input type="text"
+                       id="chat-input"
+                       class="flex-grow bg-gray-100 rounded-full px-4 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-bv-yellow"
+                       placeholder="Escribe tu mensaje...">
+                <button id="send-btn"
+                        class="bg-bv-dark text-white w-9 h-9 rounded-full flex items-center justify-center hover:bg-gray-800 flex-shrink-0">
+                    <i class="fas fa-paper-plane text-xs"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Script del chatbot (separado) -->
+    <script src="js/chat.js"></script>
+
+</body>
+</html>
